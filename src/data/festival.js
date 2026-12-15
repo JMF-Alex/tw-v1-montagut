@@ -70,3 +70,10 @@ export const tickets = [
     perks: ['3-day access', 'Backstage tour', 'Meet the artists', 'Premium lounge'],
   },
 ]
+
+export const socials = [
+  { name: 'Instagram', url: 'https://instagram.com' },
+  { name: 'X', url: 'https://x.com' },
+  { name: 'YouTube', url: 'https://youtube.com' },
+  { name: 'TikTok', url: 'https://tiktok.com' },
+]
