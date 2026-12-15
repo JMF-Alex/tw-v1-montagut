@@ -2,6 +2,7 @@
 import HeroSection from './components/HeroSection.vue'
 import LineupSection from './components/LineupSection.vue'
 import ScheduleSection from './components/ScheduleSection.vue'
+import TicketsSection from './components/TicketsSection.vue'
 </script>
 
 <template>
@@ -9,5 +10,6 @@ import ScheduleSection from './components/ScheduleSection.vue'
     <HeroSection />
     <LineupSection />
     <ScheduleSection />
+    <TicketsSection />
   </div>
 </template>

@@ -46,3 +46,27 @@ export const schedule = [
     ],
   },
 ]
+
+export const tickets = [
+  {
+    id: 'general',
+    name: 'General',
+    price: 89,
+    recommended: false,
+    perks: ['3-day access', 'All stages', 'Free water refills'],
+  },
+  {
+    id: 'vip',
+    name: 'VIP',
+    price: 189,
+    recommended: true,
+    perks: ['3-day access', 'VIP area and bar', 'Fast-track entry', 'Free festival poster'],
+  },
+  {
+    id: 'backstage',
+    name: 'Backstage',
+    price: 349,
+    recommended: false,
+    perks: ['3-day access', 'Backstage tour', 'Meet the artists', 'Premium lounge'],
+  },
+]
