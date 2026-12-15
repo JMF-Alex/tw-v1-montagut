@@ -1,5 +1,6 @@
 <script setup>
 import { festival } from '../data/festival'
+import CountdownTimer from './CountdownTimer.vue'
 </script>
 
 <template>
@@ -16,5 +17,6 @@ import { festival } from '../data/festival'
     <p class="mt-8 rounded-full border border-white/40 px-6 py-2 text-lg font-semibold sm:text-xl">
       {{ festival.dates }}
     </p>
+    <CountdownTimer :target="festival.startDate" />
   </header>
 </template>
